@@ -93,7 +93,7 @@ async function loadNotes() {
         // Ask our backend for all notes
 
         const response = await fetch(
-            "http://localhost:3000/api/notes"
+            "https://backend-sharing-gpsh.onrender.com/api/notes"
         );
 
 
@@ -260,9 +260,10 @@ uploadForm.addEventListener("submit", function(event) {
     console.log("Sending note:", newNote);
 
 
-    // Send note to backend
-
-    fetch("http://localhost:3000/api/notes", {
+    // Send note to backend.
+    //yuppp
+    
+    fetch("https://backend-sharing-gpsh.onrender.com/api/notes", {
 
         method: "POST",
 
