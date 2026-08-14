@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes Sharing Platform</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+      <div class="container nav-container">
+        <a href="#" class="logo">Notes<span>Share</span></a>
+
+        <nav class="navbar">
+          <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#browse">Browse Notes</a></li>
+            <li><a href="#upload">Upload Notes</a></li>
+            <li><a href="#categories">Categories</a></li>
+          </ul>
+        </nav>
+
+        <div class="auth-buttons">
+          <a href="#" class="btn btn-login">Login</a>
+          <a href="#" class="btn btn-signup">Sign Up</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <div class="container hero-container">
+          <h1 class="hero-title">Share Knowledge, Excel Together</h1>
+          <p class="hero-description">
+            Access thousands of lecture notes, study guides, and subject
+            materials uploaded by students and educators worldwide.
+          </p>
+          <div class="hero-buttons">
+            <a href="#latest" class="btn btn-primary">Browse Notes</a>
+            <a href="#upload" class="btn btn-secondary">Upload Notes</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES SECTION -->
+      <section class="features section-padding">
+        <div class="container">
+          <h2 class="section-title">Why Choose Our Platform?</h2>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon">📤</div>
+              <h3>Upload Notes</h3>
+              <p>
+                Share your handwritten or typed notes easily to help fellow
+                peers excel.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">📥</div>
+              <h3>Download PDFs</h3>
+              <p>
+                Download study material instantly in high-quality PDF formats
+                for free.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">🔍</div>
+              <h3>Search by Subject</h3>
+              <p>
+                Quickly locate exact topics across departments and academic
+                terms.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">⭐</div>
+              <h3>Save Favorites</h3>
+              <p>
+                Bookmark your top resources for quick revision right before
+                exams.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORIES SECTION -->
+      <section class="categories section-padding" id="categories">
+        <div class="container">
+          <h2 class="section-title">Explore Categories</h2>
+          <div class="categories-grid">
+            <a href="#" class="category-card" data-category="Computer Science">
+              <h3>Computer Science</h3>
+              <p>Data Structures, Algorithms, Web Dev</p>
+            </a>
+
+            <a href="#" class="category-card" data-category="Mathematics">
+              <h3>Mathematics</h3>
+              <p>Calculus, Linear Algebra, Statistics</p>
+            </a>
+
+            <a href="#" class="category-card" data-category="Physics">
+              <h3>Physics</h3>
+              <p>Mechanics, Optics, Thermodynamics</p>
+            </a>
+
+            <a href="#" class="category-card" data-category="Chemistry">
+              <h3>Chemistry</h3>
+              <p>Organic, Inorganic, Physical Chemistry</p>
+            </a>
+
+            <a href="#" class="category-card" data-category="Electronics">
+              <h3>Electronics</h3>
+              <p>Circuits, Microprocessors, Signals</p>
+            </a>
+
+            <a
+              href="#"
+              class="category-card"
+              data-category="Mechanical Engineering"
+            >
+              <h3>Mechanical Engineering</h3>
+              <p>Fluid Mechanics, CAD, Robotics</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- LATEST NOTES SECTION -->
+      <section class="latest-notes section-padding" id="latest">
+        <div class="container">
+          <h2 class="section-title">Latest Uploaded Notes</h2>
+
+          <input type="text" id="searchInput" placeholder="Search notes..." />
+
+          <div class="notes-grid">
+            <!-- javascript is handloing the input and class name is written inside js -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="upload-section section-padding" id="upload">
+      <div class="container">
+        <h2 class="section-title">Upload Your Notes</h2>
+
+        <form id="uploadForm" class="upload-form">
+          <div class="form-group">
+            <label for="noteTitle">Note Title</label>
+            <input
+              type="text"
+              id="noteTitle"
+              placeholder="Enter note title"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="noteSubject">Subject</label>
+            <input
+              type="text"
+              id="noteSubject"
+              placeholder="Enter subject"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="noteSemester">Semester</label>
+            <select id="noteSemester" required>
+              <option value="">Select Semester</option>
+              <option value="1st Semester">1st Semester</option>
+              <option value="2nd Semester">2nd Semester</option>
+              <option value="3rd Semester">3rd Semester</option>
+              <option value="4th Semester">4th Semester</option>
+              <option value="5th Semester">5th Semester</option>
+              <option value="6th Semester">6th Semester</option>
+              <option value="7th Semester">7th Semester</option>
+              <option value="8th Semester">8th Semester</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="uploaderName">Your Name</label>
+            <input
+              type="text"
+              id="uploaderName"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="noteFile">Upload PDF</label>
+            <input type="file" id="noteFile" accept=".pdf" required />
+          </div>
+
+          <button type="submit" class="btn btn-primary">Upload Note</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-info">
+          <h3>Notes Sharing Platform</h3>
+          <p>Empowering students through accessible academic resources.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#">About Us</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Notes Sharing Platform. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
